@@ -20,9 +20,13 @@ class MainActivity : ComponentActivity() {
         setContent {
             TimerTheme {
                 Text("Hello Robert")
-
+                Scaffold { innerPdding ->
+                    Text("Hiiiiiiii", Modifier.padding(innerPdding))
+                }
             }
+
         }
     }
 }
+
 
